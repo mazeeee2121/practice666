@@ -82,12 +82,6 @@ python -m venv .venv
 .venv\Scripts\activate
 ```
 
-Активация в macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
-
 Установка зависимостей и запуск API:
 
 ```bash
