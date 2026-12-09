@@ -1,0 +1,30 @@
+{
+  "hero": {
+    "file": "horse-1.jpg",
+    "url": "https://i.pinimg.com/1200x/33/ad/7e/33ad7e134b4ae3d9e06acb358549ce0b.jpg"
+  },
+  "lesson-basic": {
+    "file": "horse-2.jpg",
+    "url": "https://i.pinimg.com/1200x/f0/43/6d/f0436d73acbf79a6ffc6c7998956f058.jpg"
+  },
+  "horse-walk": {
+    "file": "horse-3.jpg",
+    "url": "https://i.pinimg.com/1200x/07/af/58/07af586fd344d756cf72d3c870860fb6.jpg"
+  },
+  "kids-lesson": {
+    "file": "horse-4.jpg",
+    "url": "https://i.pinimg.com/736x/50/99/b4/5099b4be625cbff264a7f589931a8df2.jpg"
+  },
+  "training": {
+    "file": "horse-5.jpg",
+    "url": "https://i.pinimg.com/736x/d7/37/8d/d7378df6806e137593206de486654b09.jpg"
+  },
+  "photo-session": {
+    "file": "horse-6.jpg",
+    "url": "https://i.pinimg.com/736x/04/44/92/04449267ba4e97b18fd124f593e54c94.jpg"
+  },
+  "horse-intro": {
+    "file": "horse-7.jpg",
+    "url": "https://i.pinimg.com/736x/83/55/d1/8355d11cc6eb8916988c9f7ab500f57b.jpg"
+  }
+}
